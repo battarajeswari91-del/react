@@ -1,38 +1,115 @@
-.App {
+header {
+  background-color: red;
+  color: white;
   text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  position: fixed;
+  top: 0;
+  height: 44px;
+  width: 100%;
+}
+
+footer {
+  background-color: green;
   color: white;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  bottom: 0;
+  height: 35px;
+  width: 100%;
 }
 
-.App-link {
-  color: #61dafb;
+.list-view {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.grid-view {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,
+  1fr));
+  gap: 24px;
+  padding: 0px 30px 0px 0px;
+}
+
+.button-group {
+  padding: 0px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.product-image {
+  height: 100px;
+  width: 100px;
+}
+
+.product-item {
+  display: flex;
+}
+.product-list {
+  padding: 70px;
+}
+.list-view-details {
+  padding: 0px 50px;
+}
+.grid-view-details {
+  padding: 0px 50px;
+}
+.button-search {
+  width: 70%;
+}
+.button-container {
+  padding: 10px;
+}
+.button-view {
+  margin-left: 20px;
+}
+.button-add {
+  background-color: yellow;
+  margin-left: 20px;
+  shape: round;
+  border-radius: 30%;
+  height: 30px;
+  width: 80px;
+}
+.button-buy {
+  background-color: chartreuse;
+  margin-left: 20px;
+  shape: round;
+  border-radius: 30%;
+  height: 30px;
+  width: 80px;
+}
+.button-cart {
+  background-color: white;
+  margin-left: 900px;
+
+}
+.product-details-view {
+  text-align: left;
+  padding: 50px;
+}
+.product-info {
+  padding: 20px;
+}
+img {
+  border-radius: 8px;
+  width: 150px;
+  height: 150px;
+}
+.button-wishlist {
+  background-color: orange;
+  margin-left: 20px;
+  shape: round;
+  border-radius: 30%;
+  height: 30px;
+  width: 80px;
 }
