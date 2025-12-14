@@ -22,5 +22,13 @@ export const Products = [
         color: "blue",
         image: "https://m.media-amazon.com/images/I/815UZPn8WUL._SL1500_.jpg",
         description: "used to display"
+    },
+    {
+        id: "3FA0511",
+        name: "Monitor",
+        price: 300,
+        color: "blue",
+        image: "https://m.media-amazon.com/images/I/815UZPn8WUL._SL1500_.jpg",
+        description: "used to display"
     }
 ];
