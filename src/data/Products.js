@@ -21,6 +21,6 @@ export const Products = [
         price: 300,
         color: "blue",
         image: "https://m.media-amazon.com/images/I/815UZPn8WUL._SL1500_.jpg",
-        description: "used to see"
+        description: "used to display"
     }
 ];
