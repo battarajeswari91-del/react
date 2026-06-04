@@ -3,7 +3,7 @@ function Footer() {
     return (
         <div>
             <footer>
-                <p className="three">thank you for visiting my store</p>
+                <p className="three">Thank you for visiting my store</p>
             </footer>
         </div>
 

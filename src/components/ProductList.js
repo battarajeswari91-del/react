@@ -23,21 +23,20 @@ function ProductList({ addToCart, addToWishList }) {
 
             </div>
             <div className={view === 'list-view' ? 'list-view' : 'grid-view'}>
-                <div>{filteredProducts.map(product => (
-                    <div key={product.id}> <Link to={`/product/${product.id}`}>
-                        <h2>{product.name}</h2>
-                        <div className='product-item'>
-                            <ul>
-                                <img src={product.image} />
-                            </ul>
-                            <div className={`product-details ${view === 'list-view' ? 'list-view-details' : 'grid-view-details'}`}>
-                                <p>price : ${product.price}</p>
-                                <p>color : {product.color}</p>
-                                <p>description : {product.description}</p>
-                                <p>code:{product.id}</p>
+                {filteredProducts.map(product => (
+                    <div key={product.id}>
+                        <Link to={`/product/${product.id}`}>
+                            <div className='product-item'>
+                                <h2>{product.name}</h2>
+                                <img src={product.image} alt={product.name} />
+                                <div className={`product-details ${view === 'list-view' ? 'list-view-details' : 'grid-view-details'}`}>
+                                    <p>price : ${product.price}</p>
+                                    <p>color : {product.color}</p>
+                                    <p>description : {product.description}</p>
+                                    <p>code:{product.id}</p>
+                                </div>
                             </div>
-                        </div>
-                    </Link>
+                        </Link>
                         <div className='button-container'>
                             <button className='button-add' onClick={() => addToCart(product)}>add to cart</button>
                             <button className='button-buy'>buy now</button>
@@ -46,7 +45,6 @@ function ProductList({ addToCart, addToWishList }) {
                         {view === "list-view" && <hr />}
                     </div>
                 ))}
-                </div>
             </div>
         </div >
     );

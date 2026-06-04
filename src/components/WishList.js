@@ -1,6 +1,6 @@
 import React from 'react'
 
-export default function WishList({ wishList }) {
+export default function WishList({ wishList, removeFromWishList }) {
     return (
         <div className='product-details-view'>
             {wishList.map(product => (
@@ -12,10 +12,11 @@ export default function WishList({ wishList }) {
                         <p>Color: {product.color}</p>
                         <p>Description: {product.description}</p>
                         <p>id: {product.id}</p>
+                        <button className='button-remove' onClick={() => removeFromWishList(product.id)}>remove</button>
                     </div>
                 </div>
             ))}
-            <button onClick={() => window.history.back()}>back to list</button>
+            <button className='button-back' onClick={() => window.history.back()}>back to list</button>
         </div>
     )
 }

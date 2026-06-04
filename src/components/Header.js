@@ -4,7 +4,13 @@ function Header({ cart = [], wishList = [] }) {
     return (
         <div>
             <header>
-                <p className="one">welcome to my store</p>
+                <p>welcome to my store</p>
+                <Link to={'/'} className='button-home'>
+                    Home
+                </Link>
+                <Link to={'/login'} className='button-login'>
+                    Login
+                </Link>
                 <Link to={'/cartList'} className='button-cart'>
                     cartList ({cart.length})
                 </Link>
